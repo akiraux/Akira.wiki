@@ -8,11 +8,11 @@ I’m a Linux user myself, and I’ve been for years, but I’m the first to adm
 
 _The sole purpose of Akira is to drastically change that._
 
-# What does it do?
+## What does it do?
 
 The main purpose of **Akira** is to offer a fast and intuitive _tool to create Web and Mobile interfaces_, more like **Sketch**, **Figma**, or **Adobe XD**, with a completely native experience for Linux.
 
-# How is this different from Inkscape, Glade, or QML Editor?
+## How is this different from Inkscape, Glade, or QML Editor?
 
 It is drastically different in every aspect, from its purpose, to the different usability approach we're building.
 
