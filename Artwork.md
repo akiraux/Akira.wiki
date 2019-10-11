@@ -2,9 +2,12 @@
 
 A basic draw in Akira:
 
+> Saved with https://github.com/akiraux/Akira/tree/wip/albfan/serialization
+
+> This format may vary in a definitive release
+
 ![basic akira](images/artwork/basic-akira.png)
 
-This format may vary in definitive release
 ```
 {
   "items": [
