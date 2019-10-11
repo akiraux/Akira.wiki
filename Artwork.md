@@ -2,6 +2,7 @@
 
 A basic draw in Akira:
 
+![basic akira](images/artwork/basic-akira.png)
 
 This format may vary in definitive release
 ```
