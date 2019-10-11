@@ -7,6 +7,7 @@ A basic draw in Akira:
 > This format may vary in a definitive release
 
 ![basic akira](images/artwork/basic-akira.png)
+[basic.akira](files/artwork/basic.akira)
 
 ```
 {
